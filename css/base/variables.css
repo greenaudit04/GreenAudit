@@ -1,0 +1,119 @@
+/* ==============================
+        root --> Es la raiz de la página
+    ============================== */
+:root{
+
+    /* ==============================
+       COLORES PRINCIPALES
+    ============================== */
+
+    --primary:#2E7D32;
+    --primary-dark:#1B5E20;
+    --primary-light:#66BB6A;
+
+    --secondary:#1565C0;
+    --secondary-dark:#0D47A1;
+    --secondary-light:#64B5F6;
+
+    --accent:#00ACC1;
+
+    /* ==============================
+       BACKGROUNDS
+    ============================== */
+
+    --bg-primary:#F4F8F6;
+    --bg-secondary:#FFFFFF;
+    --bg-tertiary:#EDF5F1;
+    --bg-dark:#1E293B;
+
+    /* ==============================
+       TEXTOS
+    ============================== */
+
+    --text-primary:#334155;
+    --text-secondary:#64748B;
+    --text-white:#FFFFFF;
+
+    /* ==============================
+       ESTADOS
+    ============================== */
+
+    --success:#16A34A;
+    --warning:#F59E0B;
+    --danger:#DC2626;
+    --info:#0EA5E9;
+
+    /* ==============================
+       BORDES
+    ============================== */
+
+    --border:#CBD5E1;
+    /* ==============================
+       SOMBRAS
+    ============================== */
+
+    --shadow-sm:0 2px 8px rgba(15,23,42,.06);
+
+    --shadow-md:0 10px 25px rgba(15,23,42,.08);
+
+    --shadow-lg:0 20px 45px rgba(15,23,42,.12);
+
+    /* ==============================
+       BORDER RADIUS
+    ============================== */
+
+    --radius-sm:6px;
+    --radius-md:12px;
+    --radius-lg:20px;
+    --radius-xl:32px;
+
+    /* ==============================
+       TRANSICIONES
+    ============================== */
+
+    --transition:.35s ease;
+
+    /* ==============================
+         ESPACIADOS
+      ============================== */
+
+    --space-xs:0.5rem;
+    --space-sm:1rem;
+    --space-md:1.5rem;
+    --space-lg:2rem;
+    --space-xl:3rem;
+    --space-xxl:5rem;
+
+    /* ==============================
+         TAMAÑOS 
+      ============================== */
+
+    --container-width:1320px;
+
+    --navbar-height:90px;
+
+    /* ==============================
+            TIPOGRAFÍA
+      ============================== */
+
+    --font-title: "Poppins", sans-serif;
+
+    --font-text: "Inter", sans-serif;
+
+    /* ==============================
+            CONTAINER
+      ============================== */
+
+    --container-width:1320px;
+
+    --navbar-height:90px;
+
+
+
+
+
+
+
+    
+
+}

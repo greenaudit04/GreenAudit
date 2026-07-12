@@ -1,0 +1,29 @@
+body{
+
+    /* Tipografía */
+
+    /* Colores */
+
+    /* Fondo */
+
+    /* Comportamiento */
+
+}
+
+Y cuando hagamos un botón:
+
+.btn{
+
+    /* Display */
+
+    /* Tamaño */
+
+    /* Espaciado */
+
+    /* Colores */
+
+    /* Bordes */
+
+    /* Animaciones */
+
+}

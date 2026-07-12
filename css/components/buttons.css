@@ -1,0 +1,39 @@
+
+
+/*=========================================================
+                BOTÓN PRINCIPAL
+=========================================================*/
+
+.btn-audit{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:.8rem;
+
+    padding:1rem 2rem;
+
+    background:var(--primary);
+
+    color:var(--text-white);
+
+    border-radius:var(--radius-md);
+
+    font-weight:600;
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--transition);
+
+}
+
+.btn-audit:hover{
+
+    background:var(--primary-dark);
+
+    transform:translateY(-4px);
+
+}

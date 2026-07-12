@@ -1,0 +1,296 @@
+/*=========================================================
+                        HERO
+===========================================================
+
+Proyecto:
+GreenAudit
+
+Descripción:
+
+Controla el diseño del Hero principal.
+
+Responsabilidades:
+
+✔ Layout
+✔ Contenido
+✔ Botón
+✔ Imagen
+✔ Responsive
+
+=========================================================*/
+
+
+/*=========================================================
+                    HERO GENERAL
+=========================================================*/
+
+.hero{
+
+    display:flex;
+
+    align-items:center;
+
+    min-height:calc(100vh - var(--navbar-height));
+
+    background:linear-gradient(
+        180deg,
+        var(--bg-primary),
+        #FFFFFF
+    );
+
+}
+
+/*=========================================================
+                CONTENIDO
+=========================================================*/
+
+.hero-content{
+
+    max-width:600px;
+
+}
+
+.hero-badge{
+
+    display:inline-block;
+
+    margin-bottom:var(--space-lg);
+
+    padding:.5rem 1rem;
+
+    border-radius:999px;
+
+    background:rgba(46,125,50,.10);
+
+    color:var(--primary);
+
+    font-weight:600;
+
+}
+
+
+.hero-title{
+
+    margin-bottom:var(--space-lg);
+
+    font-size:clamp(2.8rem,5vw,4.5rem);
+
+    line-height:1.1;
+
+}
+
+.hero-title span{
+
+    color:var(--primary);
+
+}
+
+
+
+.hero-description{
+
+    margin-bottom:var(--space-xl);
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    color:var(--text-secondary);
+
+}
+
+
+
+.hero-btn{
+
+    padding:.9rem 2rem;
+
+    border-radius:var(--radius-lg);
+
+}
+
+
+
+
+/*=========================================================
+                    DIVIDER
+=========================================================*/
+
+.hero-divider{
+
+    width:90px;
+
+    height:4px;
+
+    margin:var(--space-lg) 0;
+
+    border-radius:999px;
+
+    background:var(--primary);
+
+}
+
+
+
+/*=========================================================
+                    FEATURES
+=========================================================*/
+
+.hero-features{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:var(--space-lg);
+
+    margin-top:var(--space-xl);
+
+}
+
+.hero-feature{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:.5rem;
+
+    padding:.60rem 1rem;
+
+    background:var(--bg-secondary);
+
+    border:5px solid var(--border);
+
+    border-radius:var(--radius-md);
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+.hero-feature i{
+
+    color:var(--primary);
+
+    font-size:1.1rem;
+
+}
+
+.hero-feature span{
+
+    font-weight:500;
+
+    color:var(--text-secondary);
+
+}
+
+/*=========================================================
+                    HERO IMAGE
+=========================================================*/
+
+.hero-image{
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.hero-image img{
+
+    position:relative;
+
+    z-index:1;
+
+    width:100%;
+
+    max-width:520px;
+
+    animation:float 6s ease-in-out infinite;
+
+    filter:drop-shadow(0 25px 40px rgba(0,0,0,.15));
+
+}
+
+.hero-image-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+
+.hero-image::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:620px;
+
+    height:620px;
+
+    border-radius:50%;
+
+    background:rgba(46,125,50,.08);
+
+    z-index:0;
+
+}
+
+
+
+@media (max-width:992px){
+
+    .hero{
+
+        text-align:center;
+
+    }
+
+    .hero-content{
+
+        margin:0 auto;
+
+    }
+
+    .hero-image{
+
+        margin-top:3rem;
+
+    }
+
+}
+
+
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+

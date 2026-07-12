@@ -1,0 +1,87 @@
+/*=========================================================
+                    RESET.CSS
+===========================================================
+
+Proyecto:
+GreenAudit
+
+Descripción:
+Reinicia los estilos predeterminados del navegador para
+garantizar un comportamiento uniforme en todos los
+dispositivos y navegadores.
+
+Responsabilidades:
+
+✔ Eliminar márgenes y paddings por defecto.
+✔ Configurar el modelo de caja.
+✔ Mejorar el comportamiento de imágenes.
+✔ Normalizar listas y enlaces.
+✔ Activar desplazamiento suave.
+
+=========================================================*/
+
+
+/*=========================================================
+                SELECTOR UNIVERSAL
+=========================================================*/
+
+*{
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+/*=========================================================
+                        HTML
+=========================================================*/
+
+html{
+
+    scroll-behavior: smooth;
+
+}
+
+
+/*=========================================================
+                    IMÁGENES
+=========================================================*/
+
+img{
+
+    display: block;
+
+    max-width: 100%;
+
+    height: auto;
+
+}
+
+
+/*=========================================================
+                    LISTAS
+=========================================================*/
+
+ul,
+ol{
+
+    list-style: none;
+
+}
+
+
+/*=========================================================
+                    ENLACES
+=========================================================*/
+
+a{
+
+    text-decoration: none;
+
+    color: inherit;
+
+}

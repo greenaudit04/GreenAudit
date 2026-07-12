@@ -1,0 +1,119 @@
+/*=========================================================
+                        NAVBAR
+===========================================================
+
+Proyecto:
+GreenAudit
+
+Descripción:
+
+Controla el diseño del Navbar.
+
+Responsabilidades:
+
+✔ Logo
+✔ Navegación
+✔ Responsive
+✔ Botón modo oscuro
+
+=========================================================*/
+
+
+/*=========================================================
+                    NAVBAR GENERAL
+=========================================================*/
+
+.navbar-custom{
+
+    min-height: var(--navbar-height);
+
+    background-color: var(--bg-tertiary);
+
+    box-shadow: var(--shadow-sm);
+
+    transition: var(--transition);
+
+}
+
+
+/*=========================================================
+                    LOGO
+=========================================================*/
+
+.navbar-brand-custom{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: var(--space-sm);
+
+}
+
+
+/* Imagen */
+
+.navbar-logo{
+
+    width: 50px;
+
+    height: auto;
+
+}
+
+
+/* Texto */
+
+.navbar-brand-text{
+
+    font-family: var(--font-title);
+
+    font-size: 1.35rem;
+
+    font-weight: 700;
+
+    color: var(--primary);
+
+}
+
+
+/*=========================================================
+                    MENÚ
+=========================================================*/
+
+.navbar-menu{
+
+    display:flex;
+
+    align-items: center;
+
+    gap: var(--space-sm);
+
+}
+
+
+/*=========================================================
+                    LINKS
+=========================================================*/
+
+.navbar-link{
+
+    position: relative;
+
+    font-weight: 500;
+
+    color: var(--text-primary);
+
+    transition: var(--transition);
+
+    display:block;
+
+    padding:0.5rem 1rem;
+
+}
+
+.navbar-link:hover{
+
+    color: var(--primary);
+
+}

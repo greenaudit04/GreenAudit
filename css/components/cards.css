@@ -1,0 +1,357 @@
+/*=========================================================
+                        CARDS
+===========================================================
+
+Proyecto:
+GreenAudit
+
+Descripción:
+
+Define el diseño de todas las tarjetas del proyecto.
+
+Responsabilidades:
+
+✔ Cards generales
+
+✔ Hover
+
+✔ Iconos
+
+✔ Títulos
+
+✔ Texto
+
+=========================================================*/
+
+
+
+/*=========================================================
+                    CARD GENERAL
+=========================================================*/
+
+.audit-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+    height:100%;
+
+    padding:var(--space-xl);
+
+    background:var(--bg-secondary);
+
+    border:2px solid var(--border);
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--transition);
+
+    position:relative;
+    overflow: hidden;
+
+}
+
+.audit-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+
+/*=========================================================
+                    ICONO
+=========================================================*/
+
+.audit-card-icon{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:80px;
+
+    height:80px;
+
+    margin-bottom:var(--space-lg);
+
+    border-radius:50%;
+
+    background:rgba(46,125,50,.08);
+
+    color:var(--primary);
+
+    font-size:2rem;
+
+}
+
+
+.audit-card-title{
+
+    margin-bottom:var(--space-md);
+
+}
+
+
+.audit-card-text{
+
+    color:var(--text-secondary);
+
+}
+
+
+/*=========================================================
+            CARD DESTACADA
+=========================================================*/
+
+.audit-card-featured{
+
+    position:relative;
+
+    border:2px solid rgba(127, 133, 173, 0.419);
+
+    background:linear-gradient(
+        180deg,
+        #FFFFFF,
+        #F8FCF9
+    );
+
+}
+
+/*=========================================================
+                NÚMERO
+=========================================================*/
+
+.card-number{
+
+    position:absolute;
+
+    top:1rem;
+
+    right:1.5rem;
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    color:rgba(46, 125, 50, 0.347);
+
+    pointer-events:none;
+
+    user-select:none;
+
+}
+
+.audit-card-icon,
+.audit-card-title,
+.audit-card-text{
+
+    position:relative;
+
+    z-index:2;
+
+}
+
+/*
+.card-number{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:50px;
+
+    height:50px;
+
+    margin-bottom:1rem;
+
+    border-radius:50%;
+
+    background:rgba(46,125,50,.10);
+
+    color:var(--primary);
+
+    font-weight:700;
+
+}
+*/
+
+/*=========================================================
+                MINI CARD
+=========================================================*/
+
+.audit-card-mini{
+
+
+    position:relative;
+
+    overflow:hidden;
+
+    top:1rem;
+
+    right:1.5rem;
+
+    font-size:3rem;
+
+    font-weight:700;
+
+    color:rgba(46, 125, 50, 0.703);
+
+    pointer-events:none;
+
+    user-select:none;
+
+    padding:var(--space-lg);
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.audit-card-mini .audit-card-icon{
+
+    width:60px;
+
+    height:60px;
+
+    font-size:1.5rem;
+
+}
+
+.audit-card-mini .audit-card-title{
+
+    font-size:1.15rem;
+
+}
+
+.audit-card-mini .audit-card-text{
+
+    font-size:.95rem;
+
+}
+
+.audit-card-mini::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:0;
+
+    height:4px;
+
+    background:var(--primary);
+
+    transition:var(--transition);
+
+}
+
+.audit-card-mini:hover::after{
+
+    width:100%;
+
+}
+
+.audit-card-mini .audit-card-icon{
+
+    width:64px;
+
+    height:64px;
+
+    border-radius:var(--radius-md);
+
+    background:rgba(46,125,50,.08);
+
+    color:var(--primary);
+
+}
+
+.audit-card-mini:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+
+
+/*=========================================================
+                DOWNLOAD CARD
+=========================================================*/
+
+.download-card{
+
+    max-width:700px;
+
+    margin:0 auto;
+
+    padding:3rem;
+
+    text-align:center;
+
+    background:var(--bg-secondary);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius-xl);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.download-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:0 auto 1.5rem;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(46,125,50,.10);
+
+    color:var(--primary);
+
+    font-size:2.4rem;
+
+}
+
+.download-info{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:2rem;
+
+    margin:2rem 0;
+
+    color:var(--text-secondary);
+
+    flex-wrap:wrap;
+
+}

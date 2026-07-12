@@ -1,0 +1,394 @@
+/* =========================================================
+                    ACCORDION.CSS
+    ============================================================
+    
+    Proyecto: GreenAudit
+    Descripción: Estilos para el acordeón de metodología
+    Basado en la arquitectura del acordeón de servicios
+    Responsabilidades:
+    ✔ Contenedor principal
+    ✔ Tarjetas del acordeón
+    ✔ Cabeceras y botones
+    ✔ Contenido desplegable
+    ✔ Animaciones y transiciones
+    ✔ Responsive
+    ========================================================= */
+
+/* =========================================================
+                    CONTENEDOR PRINCIPAL
+========================================================= */
+
+#accordion-metodologia {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* =========================================================
+                    TARJETAS DEL ACORDEÓN
+========================================================= */
+
+#accordion-metodologia .card {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg) !important;
+    margin-bottom: var(--space-md);
+    overflow: hidden;
+    transition: var(--transition);
+    box-shadow: var(--shadow-sm);
+}
+
+/* Efecto hover en la tarjeta */
+#accordion-metodologia .card:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+/* Tarjeta activa */
+#accordion-metodologia .card.active {
+    border-color: var(--primary);
+    border-top: 4px solid var(--primary);
+    box-shadow: var(--shadow-md);
+}
+
+/* =========================================================
+                    CABECERA DE LA TARJETA
+========================================================= */
+
+#accordion-metodologia .card-header {
+    background: linear-gradient(135deg, var(--bg-primary), var(--bg-tertiary));
+    border-bottom: 1px solid var(--border);
+    padding: 0;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0 !important;
+}
+
+/* =========================================================
+                    BOTÓN DEL ACORDEÓN
+========================================================= */
+
+#accordion-metodologia .btn-link {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    width: 100%;
+    text-align: left;
+    padding: 18px 25px;
+    color: var(--text-primary) !important;
+    font-weight: 600;
+    font-size: 1.1rem;
+    text-decoration: none !important;
+    background: transparent !important;
+    border: none;
+    position: relative;
+    transition: var(--transition);
+}
+
+/* Número/círculo en el botón */
+#accordion-metodologia .btn-link .methodology-number {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, var(--primary), var(--primary-dark));
+    color: var(--text-white);
+    font-weight: 700;
+    font-size: 1rem;
+    transition: var(--transition);
+    flex-shrink: 0;
+}
+
+/* Efecto hover en el número */
+#accordion-metodologia .btn-link:hover .methodology-number {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 6px rgba(46, 125, 50, 0.15);
+}
+
+/* Botón activo - número resaltado */
+#accordion-metodologia .btn-link:not(.collapsed) .methodology-number {
+    box-shadow: 0 0 0 8px rgba(46, 125, 50, 0.12);
+}
+
+/* Título del botón */
+#accordion-metodologia .btn-link .methodology-title {
+    flex: 1;
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+/* Efecto hover en el botón */
+#accordion-metodologia .btn-link:hover {
+    color: var(--primary) !important;
+    background: rgba(46, 125, 50, 0.04) !important;
+}
+
+#accordion-metodologia .btn-link:hover .methodology-title {
+    color: var(--primary);
+}
+
+/* Botón cuando está activo/expandido */
+#accordion-metodologia .btn-link:not(.collapsed) {
+    color: var(--primary) !important;
+    background: rgba(46, 125, 50, 0.06) !important;
+}
+
+#accordion-metodologia .btn-link:not(.collapsed) .methodology-title {
+    color: var(--primary);
+}
+
+/* Flecha/ícono del botón */
+.accordion-arrow {
+    margin-left: auto;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+    transition: var(--transition);
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(46, 125, 50, 0.08);
+}
+
+#accordion-metodologia .btn-link:hover .accordion-arrow {
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+#accordion-metodologia .btn-link:not(.collapsed) .accordion-arrow {
+    transform: rotate(180deg);
+    background: var(--primary);
+    color: var(--text-white);
+}
+
+/* =========================================================
+                    CUERPO DEL ACORDEÓN
+========================================================= */
+
+#accordion-metodologia .card-body {
+    background: var(--bg-secondary);
+    color: var(--text-secondary);
+    padding: 0 25px 25px 25px;
+    line-height: 1.8;
+    font-size: 0.95rem;
+    border-top: 1px solid var(--border);
+}
+
+/* Resaltar texto importante */
+#accordion-metodologia .card-body strong {
+    color: var(--primary);
+}
+
+/* Descripción */
+#accordion-metodologia .card-body .methodology-description {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+/* Listas dentro del contenido */
+#accordion-metodologia .card-body ul {
+    list-style: none;
+    padding-left: 0;
+    margin-top: 0.5rem;
+}
+
+#accordion-metodologia .card-body ul li {
+    padding: 6px 0;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--text-primary);
+}
+
+#accordion-metodologia .card-body ul li::before {
+    content: '▸';
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+/* =========================================================
+                    ANIMACIONES
+========================================================= */
+
+/* Animación de apertura */
+#accordion-metodologia .collapse {
+    transition: all 0.35s ease;
+}
+
+#accordion-metodologia .collapse.show {
+    animation: accordionSlideDown 0.35s ease-out;
+}
+
+@keyframes accordionSlideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================================================
+                    ACCESIBILIDAD
+========================================================= */
+
+#accordion-metodologia .btn-link:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: -3px;
+    border-radius: var(--radius-sm);
+}
+
+/* =========================================================
+                    REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    #accordion-metodologia .card,
+    #accordion-metodologia .btn-link,
+    #accordion-metodologia .btn-link .methodology-number,
+    #accordion-metodologia .collapse {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+    
+    #accordion-metodologia .collapse.show {
+        animation: none !important;
+    }
+}
+
+/* =========================================================
+                    RESPONSIVE
+========================================================= */
+
+@media (max-width: 768px) {
+    #accordion-metodologia .btn-link {
+        font-size: 0.95rem;
+        padding: 15px 18px;
+        gap: 1rem;
+    }
+    
+    #accordion-metodologia .btn-link .methodology-number {
+        width: 42px;
+        height: 42px;
+        min-width: 42px;
+        font-size: 0.85rem;
+    }
+    
+    #accordion-metodologia .btn-link .methodology-title {
+        font-size: 0.95rem;
+    }
+    
+    #accordion-metodologia .card-body {
+        padding: 0 18px 18px 18px;
+        font-size: 0.9rem;
+    }
+    
+    .accordion-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #accordion-metodologia .btn-link {
+        font-size: 0.85rem;
+        padding: 12px 14px;
+        gap: 0.75rem;
+        flex-wrap: wrap;
+    }
+    
+    #accordion-metodologia .btn-link .methodology-number {
+        width: 36px;
+        height: 36px;
+        min-width: 36px;
+        font-size: 0.75rem;
+    }
+    
+    #accordion-metodologia .btn-link .methodology-title {
+        font-size: 0.85rem;
+        flex: 1 1 100%;
+        order: 1;
+    }
+    
+    #accordion-metodologia .card-body {
+        padding: 0 14px 14px 14px;
+        font-size: 0.85rem;
+    }
+    
+    .accordion-arrow {
+        width: 28px;
+        height: 28px;
+        font-size: 0.6rem;
+        order: 2;
+        margin-left: 0;
+    }
+}
+
+
+
+
+
+
+
+.methodology-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:.75rem;
+
+    margin-top:1.5rem;
+
+    padding:0;
+
+    list-style:none;
+
+}
+
+.methodology-list li{
+
+    display:flex;
+
+    align-items:center;
+
+    padding:.85rem 1rem;
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius-md);
+
+    background:var(--bg-primary);
+
+    transition:var(--transition);
+
+}
+
+.methodology-list li::before{
+
+    content:"✓";
+
+    margin-right:.75rem;
+
+    color:var(--primary);
+
+    font-weight:700;
+
+}
+
+.methodology-list li:hover{
+
+    border-color:var(--primary);
+
+    background:rgba(46,125,50,.05);
+
+}

@@ -1,0 +1,44 @@
+
+
+/*=========================================================
+                MENSAJE DESTACADO
+=========================================================*/
+
+.audit-quote{
+
+    display:flex;
+
+    gap:1rem;
+
+    margin-top:var(--space-xl);
+
+    padding:1.5rem;
+
+    background:var(--bg-primary);
+
+    border-left:5px solid var(--primary);
+
+    border-radius:var(--radius-md);
+
+    box-shadow:var(--shadow-sm);
+
+}
+
+
+.audit-quote i{
+
+    color:var(--primary);
+
+    font-size:1.5rem;
+
+}
+
+.audit-quote p{
+
+    margin:0;
+
+    color:var(--text-secondary);
+
+    font-style:italic;
+
+}
